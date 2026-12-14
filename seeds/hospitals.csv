@@ -1,0 +1,22 @@
+hub_id,hospital_name,city,state,hfr_id,lat,lon,home_url,known_accom_urls
+TMH_MUMBAI,Tata Memorial Hospital,Mumbai,Maharashtra,,19.0048,72.8432,https://tmc.gov.in,"https://tmc.gov.in/TMH/index.php/accomodation|https://tmc.gov.in/tmh/index.php/ancilary-services|https://tmc.gov.in/assets/PDF/TMH%20Patient%20booklet%202025%20Low%20Res.pdf"
+ACTREC_NAVI_MUMBAI,ACTREC (Tata Memorial Centre),Navi Mumbai,Maharashtra,,19.0646,73.0658,https://actrec.gov.in,https://actrec.gov.in/node/715
+AIIMS_DELHI,AIIMS New Delhi,New Delhi,Delhi,,28.5672,77.2100,https://www.aiims.edu,"https://www.aiims.edu/index.php/en/patient-welfare-services|https://aiims.edu/aiims/hosp-serv/citizen-charter/indoor-serv.htm|https://www.aiims.edu/images/pdf/notice/director1-15-11-25.pdf"
+SAFDARJUNG_DELHI,VMMC & Safdarjung Hospital,New Delhi,Delhi,,28.5685,77.2063,https://vmmc-sjh.mohfw.gov.in,https://vmmc-sjh.mohfw.gov.in/may-i-help-you
+AIIMS_BBSR,AIIMS Bhubaneswar,Bhubaneswar,Odisha,,20.2314,85.7753,https://aiimsbhubaneswar.nic.in,https://aiimsbhubaneswar.nic.in/wp-content/uploads/2025/05/DAP1.pdf
+CMC_VELLORE,Christian Medical College (CMC),Vellore,Tamil Nadu,,12.9246,79.1353,https://www.cmch-vellore.edu,"https://giving.cmch-vellore.edu/chatram/|https://giving.cmch-vellore.edu/manna/|https://www.cmch-vellore.edu/charity/"
+RCC_TVM,Regional Cancer Centre (RCC),Thiruvananthapuram,Kerala,,8.5241,76.9288,https://www.rcctvm.gov.in,
+PGIMER_CHD,PGIMER Chandigarh,Chandigarh,Chandigarh,,30.7650,76.7750,https://pgimer.edu.in,
+ADYAR_CHENNAI,Cancer Institute (WIA) Adyar,Chennai,Tamil Nadu,,13.0067,80.2414,https://cancerinstitutewia.in,
+KIDWAI_BLR,Kidwai Memorial Institute of Oncology,Bengaluru,Karnataka,,12.9372,77.5975,https://kmio.karnataka.gov.in,
+CNCI_KOL,Chittaranjan National Cancer Institute (CNCI),Kolkata,West Bengal,,22.5262,88.3484,https://www.cnci.org.in,
+SGPGI_LKO,Sanjay Gandhi PGIMS (SGPGI),Lucknow,Uttar Pradesh,,26.7438,80.9355,https://sgpgims.org.in,
+MNJ_HYD,MNJ Institute of Oncology & RCC,Hyderabad,Telangana,,17.3999,78.4631,https://mnjiorcc.telangana.gov.in,
+PACE_HYD,PACE Hospitals,Hyderabad,Telangana,,17.4486,78.3831,https://www.pacehospital.com,https://www.pacehospital.com/international-patients/accommodation-stay
+NIMHANS_BLR,NIMHANS (National Institute of Mental Health and Neurosciences),Bengaluru,Karnataka,,12.9432,77.5968,https://nimhans.ac.in,
+AIIMS_RISHIKESH,AIIMS Rishikesh,Rishikesh,Uttarakhand,,30.0772,78.2889,https://aiimsrishikesh.edu.in,
+AIIMS_JODHPUR,AIIMS Jodhpur,Jodhpur,Rajasthan,,26.2403,73.0049,https://www.aiimsjodhpur.edu.in,
+AIIMS_BHOPAL,AIIMS Bhopal,Bhopal,Madhya Pradesh,,23.2067,77.4586,https://aiimsbhopal.edu.in,
+AIIMS_PATNA,AIIMS Patna,Patna,Bihar,,25.5624,85.0413,https://aiimspatna.edu.in,
+JIPMER_PY,JIPMER Puducherry,Puducherry,Puducherry,,11.9532,79.7985,https://jipmer.edu.in,
+KGMU_LKO,King George's Medical University (KGMU),Lucknow,Uttar Pradesh,,26.8693,80.9163,https://www.kgmu.org,

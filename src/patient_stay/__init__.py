@@ -1,0 +1,1 @@
+"""Patient Stay Scraper package."""
