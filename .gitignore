@@ -4,8 +4,7 @@ __pycache__/
 .pytest_cache/
 .env
 data/raw/
-data/*.db
-output/
+output/~$*
 *.egg-info/
 dist/
 build/

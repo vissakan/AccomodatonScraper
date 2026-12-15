@@ -43,7 +43,7 @@
      python3 -m venv .venv
      .venv/bin/pip install -r requirements.txt
      ```
-  4. Run the sync from the existing database (or run a full scrape with `--sync-sheets`):
+  4. Run the sync from the pre-populated database in the repo (do **not** omit `--parse-only`, otherwise it will re-scrape without the offline OSM extract):
      ```bash
      ./run.sh --parse-only --sync-sheets
      ```
